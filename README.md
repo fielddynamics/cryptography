@@ -1,6 +1,8 @@
 # Where to Apply the Coset Shift in a Goldilocks NTT
 
-This repository contains the [Python verifier](verify_eprint.py) for Stephen Nelson’s preprint on coset shifts in a radix-two number-theoretic transform (NTT). It checks when a prover can reduce the number of general field multiplications while evaluating the same polynomial at the same points in the same order.
+[Read the preprint (PDF)](goldilocks/goldilocks-coset-ntt.pdf) · [LaTeX source](goldilocks/eprint.tex) · [Python verifier](verify_eprint.py)
+
+Stephen Nelson’s preprint studies coset shifts in a radix-two number-theoretic transform (NTT). The accompanying verifier checks when a prover can reduce the number of general field multiplications while evaluating the same polynomial at the same points in the same order.
 
 ## Reproduce the results
 
@@ -13,6 +15,14 @@ python3 -B verify_eprint.py
 ~~~
 
 A successful run ends with `PASS all ePrint checks`. If a check fails, the program raises an exception and exits with a nonzero status.
+
+To rebuild the PDF, use TeX Live with `iacrj.cls`, `metacapture.sty` and `listofitems`. Run the following commands from the repository root.
+
+~~~sh
+cd goldilocks
+pdflatex -halt-on-error -jobname=goldilocks-coset-ntt eprint.tex
+pdflatex -halt-on-error -jobname=goldilocks-coset-ntt eprint.tex
+~~~
 
 ## Read the output
 

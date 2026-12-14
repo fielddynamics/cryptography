@@ -36,6 +36,10 @@ In the eightfold expansion example, separate scaling saves 15,728,609 general mu
 
 The minimum applies to a network with one common multiplier per active stage and a diagonal input correction. These checks assess arithmetic counts and correctness within that model. They do not measure throughput or establish protocol security.
 
+## Supplementary reading
+
+[The coupling polynomial](goldilocks/supplementary/) explains how the Goldilocks prime arises from the sixth cyclotomic polynomial and links to the illustrated paper and its source files.
+
 ## Author and licence
 
 [Stephen Nelson](https://orcid.org/0009-0008-6190-3269) · [MIT licence](LICENSE)
